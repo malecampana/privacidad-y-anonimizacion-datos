@@ -1,6 +1,6 @@
 # Protección de Datos, Evaluación de Impacto y Anonimización
 
-Repositorio demostrativo de **Malena Campana** (`@malecampana`) orientado a **Privacidad por Diseño**, combinando criterios alineados con la **Ley 25.326** (Protección de Datos Personales en Argentina) y marcos como **GDPR**, junto con un ejemplo práctico de enmascaramiento de datos de prueba.
+Repositorio demostrativo (`@malecampana`) orientado a **Privacidad por Diseño**, que combina criterios alineados con la **Ley 25.326** (Protección de Datos Personales en Argentina) y marcos como **GDPR**, junto con un ejemplo práctico de enmascaramiento de datos de prueba.
 
 > **Aviso legal y ético:** Todos los ejemplos, conjuntos de datos y plantillas de este repositorio son **ficticios y de demostración**. No incluyen datos personales reales ni información confidencial. Las asesorías y evaluaciones reales se realizan con alcance definido, confidencialidad y autorización correspondiente.
 
